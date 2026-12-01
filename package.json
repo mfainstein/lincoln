@@ -43,7 +43,7 @@
     "@types/pubsub-js": "^1.8.0",
     "better-queue": "^3.8.10",
     "commander": "^6.0.0",
-    "cote": "^1.0.0",
+    "cote": "^1.2.0",
     "inquirer": "^7.3.3",
     "inversify": "^5.0.1",
     "md5": "^2.3.0",
